@@ -11,7 +11,7 @@ Welcome to the EDx52display wiki! Here you'll find comprehensive documentation f
 ## Quick Links
 
 - [Getting Started](./1.-Getting-Started)
-- [Features & Output](./Features-and-Output.md)
+- [Features & Output](./2.-Features-and-Output)
 - [Configuration](./Configuration.md)
 - [Troubleshooting](./Troubleshooting.md)
 - [Credits](./Credits.md)
