@@ -1,4 +1,4 @@
-## Download & Installation
+# Download & Installation
 
 1. Download the latest release zip from the [Releases](https://github.com/pellux-network/EDx52display/releases/latest) page.
 2. Unzip it to a location of your choice (e.g., `C:\Games\`).
@@ -8,7 +8,7 @@ If your journal file location is changed or you wish to disable any pages, see t
 
 > **To close the app:** Right-click its icon in the system tray and click `Quit`.
 
-## For Developers
+# For Developers
 
 - Build the app by running `release.ps1` or:
   ```
