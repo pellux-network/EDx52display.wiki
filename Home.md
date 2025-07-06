@@ -1,1 +1,25 @@
-Welcome to the EDx52display wiki!
+<p align="center">
+  <img src="./assets/giticon.png" alt="EDx52display Logo">
+</p>
+
+# EDx52display Wiki
+
+Welcome to the EDx52display wiki! Here you'll find comprehensive documentation for installing, configuring, and using EDx52display—a tool for displaying Elite Dangerous journal data on your Saitek/Logitech X52 Pro MFD.
+
+> **Note:** This software only works with the X52 Pro. The regular X52 HOTAS does not support third-party software for the MFD.
+
+## Quick Links
+
+- [Getting Started](./Getting-Started.md)
+- [Features & Output](./Features-and-Output.md)
+- [Configuration](./Configuration.md)
+- [Troubleshooting](./Troubleshooting.md)
+- [Credits](./Credits.md)
+
+## About
+
+EDx52display reads Elite Dangerous journal data and presents real-time system, planet, and cargo information on your X52 Pro MFD. The project is actively maintained and modernized for stability, efficiency, and compatibility with the latest Elite Dangerous journal formats.
+
+For recent changes, see the [changelog](https://github.com/pellux-network/EDx52display/blob/master/CHANGELOG.md).
+
+---
