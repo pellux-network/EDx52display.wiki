@@ -1,5 +1,3 @@
-# Configuration
-
 EDx52display uses a `conf.yaml` file in the installation folder to configure its behavior.
 
 ## Example `conf.yaml`

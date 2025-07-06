@@ -1,5 +1,3 @@
-# Features & Output
-
 EDx52display shows three pages of information on your X52 Pro MFD, most of which is sourced from your journal files and EDSM.net.
 
 ## Key Features

@@ -1,5 +1,3 @@
-# Troubleshooting
-
 EDx52display reads the journal files from your Elite Dangerous installation.
 
 ## Journal File Location

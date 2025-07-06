@@ -1,5 +1,3 @@
-# Credits
-
 ## Original Credits
 
 - [Anthony Zaprzalka](https://github.com/AZaps) – Idea and execution.

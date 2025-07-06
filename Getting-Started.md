@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Download & Installation
 
 1. Download the latest release zip from the [Releases](https://github.com/pellux-network/EDx52display/releases/latest) page.
