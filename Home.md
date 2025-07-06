@@ -24,5 +24,3 @@ Welcome to the EDx52display wiki! Here you'll find comprehensive documentation f
 EDx52display reads Elite Dangerous journal data and presents real-time system, planet, and cargo information on your X52 Pro MFD. The project is actively maintained and modernized for stability, efficiency, and compatibility with the latest Elite Dangerous journal formats.
 
 For recent changes, see the [changelog](https://github.com/pellux-network/EDx52display/blob/master/CHANGELOG.md).
-
----
